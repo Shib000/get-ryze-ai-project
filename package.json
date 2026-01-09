@@ -1,0 +1,13 @@
+{
+  "name": "ryze-website-redesign",
+  "version": "1.0.0",
+  "description": "Modern redesign of Get-Ryze.ai website",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": ["ryze", "website", "redesign"],
+  "author": "",
+  "license": "MIT"
+}
+
